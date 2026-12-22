@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="container">
+        <div class="todo-layout">
+            <div class="todo-list-panel">
+                <ul id="lista"></ul>
+            </div>
+            <div class="todo-form">
+                <div class="form-field">
+                    <label for="tytul">Tytuł:</label>
+                    <input type="text" id="tytul" required>
+                </div>
+                <div class="form-field">
+                    <label for="data">Termin:</label>
+                    <input type="date" id="data" required>
+                </div>
+                <button id="guzikDodaj" type="button">Dodaj</button>
+            </div>
+        </div>
+    </main>
+    <script src="main.js" defer></script>
+</body>
+</html>

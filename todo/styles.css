@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    overflow: hidden;
+    background: #f3e8df;
+    color: #30243b;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+.todo-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    height: 100vh;
+}
+
+.todo-list-panel {
+    overflow-y: auto;
+    background: #c5b1d0;
+    border-right: 1px solid #b49dbf;
+    padding: 6px;
+}
+
+.todo-form {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1.15fr;
+    align-items: center;
+    background: #f3e8df;
+    padding: 14vh 7vw 10vh 5vw;
+}
+
+#lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.todo-item {
+    margin-bottom: 8px;
+    padding: 10px 12px;
+    background: #fbf8f5;
+    border: 1px solid #8e7a99;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.form-field {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+    width: 100%;
+}
+
+.form-field label {
+    margin: 0;
+    font-size: clamp(16px, 1.8vw, 20px);
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.form-field input {
+    width: 56%;
+    min-width: 0;
+    height: 34px;
+    border: 1px solid #9a8b9f;
+    border-radius: 4px;
+    background: #fffdfb;
+    padding: 4px 8px;
+    color: #30243b;
+    font: 14px Arial, sans-serif;
+}
+
+.form-field input:focus {
+    outline: 2px solid #9d7bb5;
+    outline-offset: 2px;
+}
+
+button {
+    justify-self: end;
+    align-self: end;
+    width: 52%;
+    min-width: 120px;
+    height: 58px;
+    border: 1px solid #796886;
+    border-radius: 8px;
+    background: #bda2ce;
+    color: #30243b;
+    font: bold 20px Georgia, "Times New Roman", serif;
+    cursor: pointer;
+    transition: background-color 120ms ease, transform 120ms ease;
+}
+
+button:hover {
+    background: #ae8dc2;
+}
+
+button:active {
+    transform: translateY(2px);
+}
+
+@media (max-width: 640px) {
+    .todo-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 42vh 58vh;
+        height: 100vh;
+    }
+
+    .todo-list-panel {
+        border-right: 0;
+        border-bottom: 1px solid #b49dbf;
+    }
+
+    .todo-form {
+        grid-template-rows: 1fr 1fr 1.15fr;
+        padding: 5vh 8vw;
+    }
+
+    .form-field {
+        gap: 10px;
+    }
+
+    .form-field input {
+        width: 58%;
+    }
+
+    button {
+        width: 52%;
+        height: 52px;
+    }
+}
